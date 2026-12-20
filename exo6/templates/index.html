@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<!-- <form action="addPerson" method="POST">  -->
+<div id="table_container">
+    <div id="form_container">
+        <div class="form_group">
+            <label class="form_label">Nom:</label>
+            <input type="text" id="form_nom" class="form_field"/>
+        </div>
+        <div class="form_group">
+            <label class="form_label">Prénom:</label>
+            <input type="text" id="form_prenom" class="form_field"/>
+        </div>
+        <div class="form_group">
+            <label class="form_label">Points:</label>
+            <input type="number" id="form_points" class="form_field"/>
+        </div>
+        <button class="btn-add" onclick="doNewData()">Ajouter</button>
+        <button class="btn-actualiser" onclick="actualiser()">Actualiser</button>
+    </div>
+    <!-- Formulaire d'édition : caché par défaut (hidden) -->
+<div id="form_edit_container" hidden>
+    <div class="form_group">
+        <label class="form_label">id:</label>
+        <input type="text" id="form_edit_id" class="form_field" name="valId" readonly/>
+    </div>
+    <div class="form_group">
+        <label class="form_label">Nom:</label>
+        <input type="text" id="form_edit_nom" class="form_field"/>
+    </div>
+    <div class="form_group">
+        <label class="form_label">Prenom:</label>
+        <input type="text" id="form_edit_prenom" class="form_field"/>
+    </div>
+    <div class="form_group">
+        <label class="form_label">Points:</label>
+        <input type="number" id="form_edit_points" class="form_field"/>
+    </div>
+    <button class="btn-add" onclick="doEditData()">Edit</button>
+    <button class="btn-actualiser" onclick="annulerEdit()">Annuler</button>
+</div>
+<!-- </form> -->
+
+    <div class="container">
+        <!-- Corps vide : rempli par JavaScript (TP s.46) -->
+        <table id="tablePersons" border="1">
+            <thead>
+                <tr>
+                    <th class="col_number">N°</th>
+                    <th class="col_text">Nom</th>
+                    <th class="col_text">Prénom</th>
+                    <th class="col_number">Points</th>
+                    <th class="col_chkbox">Select</th>
+                    <th class="col_edit">Edit</th>
+                </tr>
+            </thead>
+        </table>
+        <div id="resume">
+            <span id="nbLignes">0 ligne(s)</span>
+            <span id="totalPoints">Total point(s)= 0</span>
+        </div>
+        <div id="container_btn">
+           <button class="btn-del" onclick="deleteRow()">
+             Supprimer
+           </button>
+           <button class="btn-console" onclick="consoleTableau()">
+              Console Tableau
+           </button>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

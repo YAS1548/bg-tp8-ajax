@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, Helvetica, sans-serif; 
+    background-color: #f4f4f4;               
+    margin: 30px;                             
+}
+
+
+.container {
+    max-width: 900px;                          
+    margin: auto;                              
+    background-color: white;                   
+    border: 1px solid #ddd;                    
+}
+
+/* Tableau des personnes */
+#tablePersons {
+    width: 100%;                               
+    border-collapse: collapse;                
+}
+
+#tablePersons th {
+    background-color: #0a7dbd;               
+    color: white;                              
+    padding: 10px;                             
+}
+
+#tablePersons td {
+    padding: 10px;                             
+    border-bottom: 1px solid #e5e5e5;          
+    font-size: 14px;                          
+}
+
+
+#tablePersons td:nth-child(1),
+#tablePersons td:nth-child(4) {
+    text-align: center;
+}
+
+#resume {
+    display: flex;                            
+    justify-content: space-between;         
+    background-color: #ececec;                
+    padding: 10px;                             
+    font-size: 14px;                          
+    color: #444;                              
+}
+
+
+#controles {
+    text-align: right;                         
+    padding: 15px;                             
+}
+
+
+.btn {
+    display: inline-block;                     
+    color: white;                              
+    padding: 8px 14px;                        
+    margin-left: 4px;                          
+    border: none;                              
+    font-size: 13px;                           
+    font-weight: bold;                        
+    text-decoration: none;                   
+    cursor: pointer;                           
+}
+
+.btnConsole   { background-color: #b8860b; }   
+.btnSupprimer { background-color: #ff0000; }   
+.btnAjouter   { background-color: #00b300; }   
+.btnBleu      { background-color: #0a6ebd; }   
+
+
+.formBox {
+    padding: 25px;                             
+}
+
+
+.formBox input[type="text"],
+.formBox input[type="number"] {
+    padding: 6px;                              
+    width: 250px;                            
+}
+
+/* Texte JSON affiché sur la page dataJson.html */
+#jsonData {
+    font-family: "Times New Roman", serif;    
+    word-wrap: break-word;                     
+}
+
+
+.btnModifier  { background-color: #000000; }
+
+button { height: 32px; cursor: pointer; border: 0; font-weight: bold; }
+.btn-add { background: #00b300; color: white; }
+.btn-actualiser { background: black; color: white; }
+.btn-console { background: #b8860b; color: white; }
+.btn-del { background: red; color: white; }
